@@ -62,3 +62,4 @@ Pin your model UIDs explicitly from day one. It is a small setting in the launch
 Xinference is an open source project maintained by its contributors. Windows is a supported platform, and model availability depends on the upstream catalogs at the time you launch. This page is an independent write-up and is not affiliated with the project maintainers.
 
 <!-- m:fd0d8b71ac -->
+
